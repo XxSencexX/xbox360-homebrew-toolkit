@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xbox360-homebrew-toolkit"
+version = "0.1.0"
+description = "Local network diagnostics and manifest tools for Xbox 360 homebrew and user-owned backups"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Xbox 360 Homebrew Toolkit contributors" }]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+xbox360-toolkit = "xbox360_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["xbox360_toolkit*"]
+
